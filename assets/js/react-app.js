@@ -57,11 +57,6 @@ function ShadeTransportApp() {
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             24/7 Hotline: +91 8115137699
           </a>
-          <div className="topline-switcher">
-            <span>Framework:</span>
-            <a href="index.html" className="active" title="Viewing React 18 SPA">React</a>
-            <a href="vue.html" title="Switch to Vue.js 3 SPA">Vue.js</a>
-          </div>
         </div>
       </div>
 
@@ -282,12 +277,67 @@ function ShadeTransportApp() {
         </div>
       </section>
 
-      {/* Services Grid: What We Move */}
+      {/* ---- TRUSTED CUSTOMERS / CLIENTS SECTION (TOP OF SERVICES WE OFFER) ---- */}
+      <section className="clients-section" id="clients">
+        <div className="container-boxed">
+          <div className="section-heading" style={{ justifyContent: 'center', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
+            <div className="eyebrow"><span className="eyebrow-line"></span> OUR TRUSTED CLIENTS &amp; PARTNERS</div>
+            <h2>Trusted by India's<br /><em>Leading Businesses.</em></h2>
+            <p className="heading-aside" style={{ textAlign: 'center', marginTop: '8px' }}>
+              From government corporations to global e-commerce giants — Shade Transport is the preferred logistics partner for businesses across India.
+            </p>
+          </div>
+
+          {/* Infinite auto-scroll marquee */}
+          <div className="clients-marquee-wrap">
+            <div className="clients-marquee">
+              {[
+                { name: 'Central Warehousing Corporation', short: 'CWC', emoji: '🏛️', color: '#1a5276', bg: '#d6eaf8' },
+                { name: 'Duroply Industries',              short: 'DUROPLY', emoji: '🪵', color: '#784212', bg: '#fdebd0' },
+                { name: 'Fairmate Chemicals',              short: 'FAIRMATE', emoji: '🧱', color: '#1e8449', bg: '#d5f5e3' },
+                { name: 'Saldar',                          short: 'SALDAR', emoji: '⚙️', color: '#6c3483', bg: '#e8daef' },
+                { name: 'Hemko',                           short: 'HEMKO', emoji: '🔧', color: '#935116', bg: '#fef9e7' },
+                { name: 'Ticom Heels',                     short: 'TICOM', emoji: '👟', color: '#1b4f72', bg: '#d6eaf8' },
+                { name: 'D.R Auto',                        short: 'D.R AUTO', emoji: '🚗', color: '#c0392b', bg: '#fadbd8' },
+                { name: 'Amazon India',                    short: 'AMAZON', emoji: '📦', color: '#e67e22', bg: '#fef5e7' },
+                { name: 'Indian Railways',                 short: 'RAILWAYS', emoji: '🚂', color: '#117a65', bg: '#d1f2eb' },
+                // Duplicate for seamless loop
+                { name: 'Central Warehousing Corporation', short: 'CWC', emoji: '🏛️', color: '#1a5276', bg: '#d6eaf8' },
+                { name: 'Duroply Industries',              short: 'DUROPLY', emoji: '🪵', color: '#784212', bg: '#fdebd0' },
+                { name: 'Fairmate Chemicals',              short: 'FAIRMATE', emoji: '🧱', color: '#1e8449', bg: '#d5f5e3' },
+                { name: 'Saldar',                          short: 'SALDAR', emoji: '⚙️', color: '#6c3483', bg: '#e8daef' },
+                { name: 'Hemko',                           short: 'HEMKO', emoji: '🔧', color: '#935116', bg: '#fef9e7' },
+                { name: 'Ticom Heels',                     short: 'TICOM', emoji: '👟', color: '#1b4f72', bg: '#d6eaf8' },
+                { name: 'D.R Auto',                        short: 'D.R AUTO', emoji: '🚗', color: '#c0392b', bg: '#fadbd8' },
+                { name: 'Amazon India',                    short: 'AMAZON', emoji: '📦', color: '#e67e22', bg: '#fef5e7' },
+                { name: 'Indian Railways',                 short: 'RAILWAYS', emoji: '🚂', color: '#117a65', bg: '#d1f2eb' },
+              ].map((c, i) => (
+                <div key={i} className="client-logo-card" style={{ background: c.bg, borderColor: c.color + '30' }}>
+                  <div className="client-logo-icon" style={{ background: c.color + '18', color: c.color }}>{c.emoji}</div>
+                  <div className="client-logo-info">
+                    <span className="client-logo-short" style={{ color: c.color }}>{c.short}</span>
+                    <span className="client-logo-full">{c.name}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Stats row */}
+          <div className="clients-stats-row">
+            <div className="clients-stat"><strong>52+</strong><span>Trusted Partners</span></div>
+            <div className="clients-stat"><strong>4788+</strong><span>Shipments Delivered</span></div>
+            <div className="clients-stat"><strong>100%</strong><span>On-Time Delivery Rate</span></div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Automatic Slider: 6 Offers */}
       <section className="section-pad" id="services">
         <div className="container-boxed">
           <div className="section-heading">
             <div>
-              <div className="eyebrow"><span className="eyebrow-line"></span> SERVICES WE OFFER</div>
+              <div className="eyebrow"><span className="eyebrow-line"></span> SERVICES WE OFFER · 6 CORE OFFERS</div>
               <h2>All Types of Transport.<br /><em>Pan-India Network.</em></h2>
             </div>
             <p className="heading-aside">
@@ -295,139 +345,158 @@ function ShadeTransportApp() {
             </p>
           </div>
 
-          <div className="services-grid-main">
-            {/* Service 1 */}
-            <article className="service-card">
-              <div className="service-header-row">
-                <span className="service-index">01 / FTL FREIGHT</span>
-                <div className="service-icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-                </div>
-              </div>
-              <h3 className="service-title">Full Truckload (FTL)</h3>
-              <p className="service-desc">
-                Dedicated non-stop trucks assigned exclusively to your consignment from Lucknow to any destination or port across India. Direct point-to-point transit with zero intermediate handling.
-              </p>
-              <div className="service-tags">
-                <span className="service-tag">Direct Highway Transit</span>
-                <span className="service-tag">Sealed Containers</span>
-                <span className="service-tag">24/7 Monitored</span>
-              </div>
-              <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20inquire%20about%20Full%20Truckload%20(FTL)%20service." target="_blank" rel="noopener noreferrer" className="service-link">
-                Book FTL via WhatsApp →
-              </a>
-            </article>
+          {(() => {
+            const SERVICE_OFFERS = [
+              {
+                index: '01 / FTL FREIGHT',
+                title: 'Full Truckload (FTL)',
+                desc: 'Dedicated non-stop trucks assigned exclusively to your consignment from Lucknow to any destination or port across India. Direct point-to-point transit with zero intermediate handling.',
+                tags: ['Direct Highway Transit', 'Sealed Containers', '24/7 Monitored'],
+                cta: 'Book FTL via WhatsApp →',
+                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20inquire%20about%20Full%20Truckload%20(FTL)%20service.',
+                external: true,
+                icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>,
+              },
+              {
+                index: '02 / MOVERS & PACKERS',
+                title: 'Packers & Movers',
+                desc: 'Professional residential and corporate relocation in Lucknow and interstate. Complete 5-layer protective packing, cautious handling of delicate glassware, furniture assembly, and doorstep unpacking.',
+                tags: ['5-Layer Bubble Packing', 'Trained Crew', 'Transit Insurance'],
+                cta: 'Plan Home Move →',
+                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20plan%20a%20home%20or%20office%20move%20with%20your%20movers%20and%20packers%20team.',
+                external: true,
+                icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>,
+              },
+              {
+                index: '03 / PART TRUCKLOAD',
+                title: 'Part Truckload (PTL / Parcel)',
+                desc: 'Economical shared cargo transportation for smaller commercial shipments that do not require an entire vehicle. Scheduled regional departures connecting Lucknow to major economic hubs.',
+                tags: ['Cost Efficient', 'Scheduled Departures', 'Hub Consolidation'],
+                cta: 'Inquire Part Load →',
+                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20have%20a%20part-load%20parcel%20consignment.',
+                external: true,
+                icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>,
+              },
+              {
+                index: '04 / INDUSTRIAL & SEAPORTS',
+                title: 'Industrial & Port Logistics',
+                desc: 'Direct highway and container hauling connecting manufacturing facilities in UP to India’s primary seaports (JNPT, Mundra, Kandla, Chennai, Vizag, Haldia) and inland dry ports (ICDs).',
+                tags: ['Port Container Haulage', 'Heavy Plant Machinery', 'ODC Cargo'],
+                cta: 'View Port Network →',
+                href: '#journey',
+                external: false,
+                icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>,
+              },
+              {
+                index: '05 / REEFER COLD CHAIN',
+                title: 'Temperature-Controlled Reefer',
+                desc: 'Precision refrigerated trucks maintaining temperatures from -25°C to +15°C for pharmaceuticals, vaccines, dairy products, and perishable agricultural commodities.',
+                tags: ['Continuous Temp Log', 'Pharma Grade', 'Express Transit'],
+                cta: 'Request Cold Chain →',
+                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%20refrigerated%20reefer%20vehicle%20service.',
+                external: true,
+                icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>,
+              },
+              {
+                index: '06 / WAREHOUSING',
+                title: 'Warehousing & Distribution',
+                desc: 'Strategically located storage, transshipment, and distribution facilities in Transport Nagar, Lucknow with 24/7 security, material handling equipment, and inventory control.',
+                tags: ['Transport Nagar Lucknow', 'Safe Staging', '24/7 Security'],
+                cta: 'Inquire Warehousing →',
+                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20am%20interested%20in%20warehousing%20and%20staging%20at%20Transport%20Nagar%20Lucknow.',
+                external: true,
+                icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><line x1="9" y1="9" x2="9" y2="9.01"/><line x1="9" y1="12" x2="9" y2="12.01"/><line x1="9" y1="15" x2="9" y2="15.01"/><line x1="9" y1="18" x2="9" y2="18.01"/></svg>,
+              },
+            ];
 
-            {/* Service 2 */}
-            <article className="service-card">
-              <div className="service-header-row">
-                <span className="service-index">02 / MOVERS &amp; PACKERS</span>
-                <div className="service-icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
-                </div>
-              </div>
-              <h3 className="service-title">Packers &amp; Movers</h3>
-              <p className="service-desc">
-                Professional residential and corporate relocation in Lucknow and interstate. Complete 5-layer protective packing, cautious handling of delicate glassware, furniture assembly, and doorstep unpacking.
-              </p>
-              <div className="service-tags">
-                <span className="service-tag">5-Layer Bubble Packing</span>
-                <span className="service-tag">Trained Crew</span>
-                <span className="service-tag">Transit Insurance</span>
-              </div>
-              <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20plan%20a%20home%20or%20office%20move%20with%20your%20movers%20and%20packers%20team." target="_blank" rel="noopener noreferrer" className="service-link">
-                Plan Home Move →
-              </a>
-            </article>
+            const [serviceSlide, setServiceSlide] = React.useState(0);
+            const [isPaused, setIsPaused] = React.useState(false);
+            const totalOffers = SERVICE_OFFERS.length;
 
-            {/* Service 3 */}
-            <article className="service-card">
-              <div className="service-header-row">
-                <span className="service-index">03 / PART TRUCKLOAD</span>
-                <div className="service-icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
-                </div>
-              </div>
-              <h3 className="service-title">Part Truckload (PTL / Parcel)</h3>
-              <p className="service-desc">
-                Economical shared cargo transportation for smaller commercial shipments that do not require an entire vehicle. Scheduled regional departures connecting Lucknow to major economic hubs.
-              </p>
-              <div className="service-tags">
-                <span className="service-tag">Cost Efficient</span>
-                <span className="service-tag">Scheduled Departures</span>
-                <span className="service-tag">Hub Consolidation</span>
-              </div>
-              <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20have%20a%20part-load%20parcel%20consignment." target="_blank" rel="noopener noreferrer" className="service-link">
-                Inquire Part Load →
-              </a>
-            </article>
+            React.useEffect(() => {
+              if (isPaused) return;
+              const timer = setInterval(() => {
+                setServiceSlide(prev => (prev + 1) % totalOffers);
+              }, 3500);
+              return () => clearInterval(timer);
+            }, [isPaused, totalOffers]);
 
-            {/* Service 4 */}
-            <article className="service-card">
-              <div className="service-header-row">
-                <span className="service-index">04 / INDUSTRIAL &amp; SEAPORTS</span>
-                <div className="service-icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-                </div>
-              </div>
-              <h3 className="service-title">Industrial &amp; Port Logistics</h3>
-              <p className="service-desc">
-                Direct highway and container hauling connecting manufacturing facilities in UP to India’s primary seaports (JNPT, Mundra, Kandla, Chennai, Vizag, Haldia) and inland dry ports (ICDs).
-              </p>
-              <div className="service-tags">
-                <span className="service-tag">Port Container Haulage</span>
-                <span className="service-tag">Heavy Plant Machinery</span>
-                <span className="service-tag">ODC Cargo</span>
-              </div>
-              <a href="#journey" className="service-link">
-                View Port Network →
-              </a>
-            </article>
+            const visibleOffers = [0, 1, 2].map(offset => SERVICE_OFFERS[(serviceSlide + offset) % totalOffers]);
 
-            {/* Service 5 */}
-            <article className="service-card">
-              <div className="service-header-row">
-                <span className="service-index">05 / REEFER COLD CHAIN</span>
-                <div className="service-icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>
+            return (
+              <div
+                className="services-slider-wrap"
+                onMouseEnter={() => setIsPaused(true)}
+                onMouseLeave={() => setIsPaused(false)}
+              >
+                <div className="services-slider-meta">
+                  <span className="services-slider-badge">
+                    <span className="pulse-dot" style={{ width: '7px', height: '7px' }}></span>
+                    AUTO-SLIDING · 6 SERVICE OFFERS
+                  </span>
+                  <span className="services-slider-counter">
+                    Offer 0{serviceSlide + 1} / 0{totalOffers}
+                  </span>
                 </div>
-              </div>
-              <h3 className="service-title">Temperature-Controlled Reefer</h3>
-              <p className="service-desc">
-                Precision refrigerated trucks maintaining temperatures from -25°C to +15°C for pharmaceuticals, vaccines, dairy products, and perishable agricultural commodities.
-              </p>
-              <div className="service-tags">
-                <span className="service-tag">Continuous Temp Log</span>
-                <span className="service-tag">Pharma Grade</span>
-                <span className="service-tag">Express Transit</span>
-              </div>
-              <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%20refrigerated%20reefer%20vehicle%20service." target="_blank" rel="noopener noreferrer" className="service-link">
-                Request Cold Chain →
-              </a>
-            </article>
 
-            {/* Service 6 */}
-            <article className="service-card">
-              <div className="service-header-row">
-                <span className="service-index">06 / WAREHOUSING</span>
-                <div className="service-icon-box">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><line x1="9" y1="9" x2="9" y2="9.01"/><line x1="9" y1="12" x2="9" y2="12.01"/><line x1="9" y1="15" x2="9" y2="15.01"/><line x1="9" y1="18" x2="9" y2="18.01"/></svg>
+                <div className="services-slider-grid" key={serviceSlide}>
+                  {visibleOffers.map((srv, idx) => (
+                    <article className="service-card services-slide-card" key={`${serviceSlide}-${srv.index}`}>
+                      <div className="service-header-row">
+                        <span className="service-index">{srv.index}</span>
+                        <div className="service-icon-box">{srv.icon}</div>
+                      </div>
+                      <h3 className="service-title">{srv.title}</h3>
+                      <p className="service-desc">{srv.desc}</p>
+                      <div className="service-tags">
+                        {srv.tags.map((tag, tIdx) => (
+                          <span className="service-tag" key={tIdx}>{tag}</span>
+                        ))}
+                      </div>
+                      <a
+                        href={srv.href}
+                        target={srv.external ? '_blank' : undefined}
+                        rel={srv.external ? 'noopener noreferrer' : undefined}
+                        className="service-link"
+                      >
+                        {srv.cta}
+                      </a>
+                    </article>
+                  ))}
+                </div>
+
+                <div className="services-slider-controls">
+                  <button
+                    type="button"
+                    className="services-nav-btn"
+                    onClick={() => setServiceSlide(s => (s - 1 + totalOffers) % totalOffers)}
+                    aria-label="Previous service offer"
+                  >
+                    &#8592; Prev
+                  </button>
+                  <div className="services-slider-dots" role="tablist" aria-label="Service offers slider">
+                    {SERVICE_OFFERS.map((srv, i) => (
+                      <button
+                        type="button"
+                        key={srv.index}
+                        className={`services-slider-dot${i === serviceSlide ? ' active' : ''}`}
+                        onClick={() => setServiceSlide(i)}
+                        aria-label={`Show ${srv.title}`}
+                      />
+                    ))}
+                  </div>
+                  <button
+                    type="button"
+                    className="services-nav-btn"
+                    onClick={() => setServiceSlide(s => (s + 1) % totalOffers)}
+                    aria-label="Next service offer"
+                  >
+                    Next &#8594;
+                  </button>
                 </div>
               </div>
-              <h3 className="service-title">Warehousing &amp; Distribution</h3>
-              <p className="service-desc">
-                Strategically located storage, transshipment, and distribution facilities in Transport Nagar, Lucknow with 24/7 security, material handling equipment, and inventory control.
-              </p>
-              <div className="service-tags">
-                <span className="service-tag">Transport Nagar Lucknow</span>
-                <span className="service-tag">Safe Staging</span>
-                <span className="service-tag">24/7 Security</span>
-              </div>
-              <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20am%20interested%20in%20warehousing%20and%20staging%20at%20Transport%20Nagar%20Lucknow." target="_blank" rel="noopener noreferrer" className="service-link">
-                Inquire Warehousing →
-              </a>
-            </article>
-          </div>
+            );
+          })()}
         </div>
       </section>
 
@@ -469,76 +538,6 @@ function ShadeTransportApp() {
               ))}
             </div>
           </div>
-
-          {/* 3-Card Box Slider — matches sample design */}
-          {(() => {
-            const FLEET_CARDS = [
-              { img: 'assets/images/tata-ace.jpg',              name: 'Mini Truck & Pickup',        desc: 'Compact Tata Ace & Mahindra Bolero for local city deliveries, quick parcel pickups and small household moves across Lucknow and nearby districts.', cap: '0.75–1.5 MT' },
-              { img: 'assets/images/eicher-lcv.jpg',            name: 'Light Commercial (LCV)',      desc: 'Dependable Eicher Pro & Tata 407 trucks for medium commercial consignments, FMCG distribution and short-to-medium interstate freight routes.', cap: '2.5–4.5 MT' },
-              { img: 'assets/images/shade-road.jpg',            name: 'Medium Goods Truck',          desc: 'Sturdy 6-wheeler trucks delivering regional and long-haul road freight with proven reliability across Indian highway conditions.', cap: '7–9.5 MT' },
-              { img: 'assets/images/tata-signa.jpg',            name: 'Heavy Multi-Axle Truck',      desc: '10 to 14-wheel heavy freight carriers built for steel consignments, bulk commodities and industrial freight across national highways.', cap: '16–25 MT' },
-              { img: 'assets/images/tata-signa.jpg',            name: 'Open-Body Flatbed',           desc: 'Open loading platform suited for crane loading of structural steel, pipes, scaffolding and oversized non-weather-sensitive cargo.', cap: '5–20 MT' },
-              { img: 'assets/images/shade-container-truck.jpg', name: 'Closed Container (32ft)',     desc: 'Fully enclosed 32ft containers for safe, weather-protected delivery of household goods, electronics, garments and packaged products.', cap: '8–15 MT' },
-              { img: 'assets/images/shade-container-truck.jpg', name: '40ft ISO Container Trailer',  desc: 'Direct port-to-destination 20ft/40ft ISO container haulage connecting Lucknow to JNPT, Mundra, Kandla, Chennai and all major seaports.', cap: '20–28 MT' },
-              { img: 'assets/images/shade-road.jpg',            name: 'Reefer / Cold Chain',         desc: 'Precision refrigerated trucks maintaining temperatures from -25°C to +15°C for pharmaceuticals, vaccines, dairy and perishable goods.', cap: '-25°C to +15°C' },
-              { img: 'assets/images/shade-road.jpg',            name: 'Tanker Truck',                desc: 'Liquid bulk tankers built to IOCL specifications for safe transport of edible oils, chemicals, water and petroleum products.', cap: '10,000–20,000 L' },
-              { img: 'assets/images/tata-ace.jpg',              name: 'Packers & Movers Van',        desc: 'Professional residential and corporate relocation with 5-layer bubble packing, trained crew, furniture assembly and doorstep unpacking.', cap: 'Full Home Load' },
-              { img: 'assets/images/tata-signa.jpg',            name: 'ODC / Flatbed Trailer',       desc: 'Oversized cargo trailers for heavy industrial machinery, transformers, windmill parts and project cargo with escort vehicles.', cap: 'Up to 50+ MT' },
-              { img: 'assets/images/shade-road.jpg',            name: 'Agricultural Commodity',      desc: 'Bulk agricultural trucks for grain, rice, wheat, sugar, cotton and produce transport from mandis to warehouses and food processing units.', cap: '5–18 MT Bulk' },
-            ];
-            const [page, setPage] = React.useState(0);
-            const perPage = 3;
-            const totalPages = Math.ceil(FLEET_CARDS.length / perPage);
-
-            React.useEffect(() => {
-              const t = setInterval(() => setPage(p => (p + 1) % totalPages), 3500);
-              return () => clearInterval(t);
-            }, [totalPages]);
-
-            const visible = FLEET_CARDS.slice(page * perPage, page * perPage + perPage);
-            // If last page has less than 3, fill from start
-            const filled = visible.length < perPage
-              ? [...visible, ...FLEET_CARDS.slice(0, perPage - visible.length)]
-              : visible;
-
-            return (
-              <div className="fc-wrap">
-                {/* 3 Cards Row */}
-                <div className="fc-row" key={page}>
-                  {filled.map((card, i) => (
-                    <div className="fc-card" key={i}>
-                      <div className="fc-card-img-wrap">
-                        <img src={card.img} alt={card.name} className="fc-card-img" />
-                        <span className="fc-card-cap">{card.cap}</span>
-                      </div>
-                      <div className="fc-card-body">
-                        <h3 className="fc-card-title">{card.name}</h3>
-                        <p className="fc-card-desc">{card.desc}</p>
-                        <a
-                          href={`https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%20${encodeURIComponent(card.name)}%20service.`}
-                          target="_blank" rel="noopener noreferrer"
-                          className="fc-card-btn"
-                        >
-                          📞 Call Now
-                        </a>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Controls */}
-                <div className="fc-controls">
-                  <button className="fc-nav-btn" onClick={() => setPage(p => (p - 1 + totalPages) % totalPages)}>&#8592; Prev</button>
-                  <div className="fc-dots">
-                    {Array.from({ length: totalPages }).map((_, i) => (
-                      <button key={i} className={`fc-dot${i === page ? ' active' : ''}`} onClick={() => setPage(i)} />
-                    ))}
-                  </div>
-                  <button className="fc-nav-btn" onClick={() => setPage(p => (p + 1) % totalPages)}>Next &#8594;</button>
-                </div>
-              </div>
-            );
-          })()}
 
           {/* Book CTA */}
           <div style={{ textAlign: 'center', marginTop: '32px' }}>
@@ -875,63 +874,6 @@ function ShadeTransportApp() {
           </section>
         );
       })()}
-
-      {/* ---- TRUSTED CUSTOMERS / CLIENTS SECTION ---- */}
-      <section className="clients-section" id="clients">
-        <div className="container-boxed">
-          <div className="section-heading" style={{ justifyContent: 'center', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
-            <div className="eyebrow"><span className="eyebrow-line"></span> OUR TRUSTED CLIENTS &amp; PARTNERS</div>
-            <h2>Trusted by India's<br /><em>Leading Businesses.</em></h2>
-            <p className="heading-aside" style={{ textAlign: 'center', marginTop: '8px' }}>
-              From government corporations to global e-commerce giants — Shade Transport is the preferred logistics partner for businesses across India.
-            </p>
-          </div>
-
-          {/* Infinite auto-scroll marquee — two rows */}
-          <div className="clients-marquee-wrap">
-            <div className="clients-marquee">
-              {/* Duplicate list for seamless loop */}
-              {[
-                { name: 'Central Warehousing Corporation', short: 'CWC', emoji: '🏛️', color: '#1a5276', bg: '#d6eaf8' },
-                { name: 'Duroply Industries',              short: 'DUROPLY', emoji: '🪵', color: '#784212', bg: '#fdebd0' },
-                { name: 'Fairmate Chemicals',              short: 'FAIRMATE', emoji: '🧱', color: '#1e8449', bg: '#d5f5e3' },
-                { name: 'Saldar',                          short: 'SALDAR', emoji: '⚙️', color: '#6c3483', bg: '#e8daef' },
-                { name: 'Hemko',                           short: 'HEMKO', emoji: '🔧', color: '#935116', bg: '#fef9e7' },
-                { name: 'Ticom Heels',                     short: 'TICOM', emoji: '👟', color: '#1b4f72', bg: '#d6eaf8' },
-                { name: 'D.R Auto',                        short: 'D.R AUTO', emoji: '🚗', color: '#c0392b', bg: '#fadbd8' },
-                { name: 'Amazon India',                    short: 'AMAZON', emoji: '📦', color: '#e67e22', bg: '#fef5e7' },
-                { name: 'Indian Railways',                 short: 'RAILWAYS', emoji: '🚂', color: '#117a65', bg: '#d1f2eb' },
-                // Duplicate for seamless scroll
-                { name: 'Central Warehousing Corporation', short: 'CWC', emoji: '🏛️', color: '#1a5276', bg: '#d6eaf8' },
-                { name: 'Duroply Industries',              short: 'DUROPLY', emoji: '🪵', color: '#784212', bg: '#fdebd0' },
-                { name: 'Fairmate Chemicals',              short: 'FAIRMATE', emoji: '🧱', color: '#1e8449', bg: '#d5f5e3' },
-                { name: 'Saldar',                          short: 'SALDAR', emoji: '⚙️', color: '#6c3483', bg: '#e8daef' },
-                { name: 'Hemko',                           short: 'HEMKO', emoji: '🔧', color: '#935116', bg: '#fef9e7' },
-                { name: 'Ticom Heels',                     short: 'TICOM', emoji: '👟', color: '#1b4f72', bg: '#d6eaf8' },
-                { name: 'D.R Auto',                        short: 'D.R AUTO', emoji: '🚗', color: '#c0392b', bg: '#fadbd8' },
-                { name: 'Amazon India',                    short: 'AMAZON', emoji: '📦', color: '#e67e22', bg: '#fef5e7' },
-                { name: 'Indian Railways',                 short: 'RAILWAYS', emoji: '🚂', color: '#117a65', bg: '#d1f2eb' },
-              ].map((c, i) => (
-                <div key={i} className="client-logo-card" style={{ background: c.bg, borderColor: c.color + '30' }}>
-                  <div className="client-logo-icon" style={{ background: c.color + '18', color: c.color }}>{c.emoji}</div>
-                  <div className="client-logo-info">
-                    <span className="client-logo-short" style={{ color: c.color }}>{c.short}</span>
-                    <span className="client-logo-full">{c.name}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Stats row */}
-          <div className="clients-stats-row">
-            <div className="clients-stat"><strong>9+</strong><span>Trusted Partners</span></div>
-            <div className="clients-stat"><strong>500+</strong><span>Shipments Delivered</span></div>
-            <div className="clients-stat"><strong>100%</strong><span>On-Time Delivery Rate</span></div>
-            <div className="clients-stat"><strong>₹Cr+</strong><span>Cargo Value Handled</span></div>
-          </div>
-        </div>
-      </section>
 
       {/* Google Reviews &amp; Client Feedback */}
       <section className="reviews-section" id="reviews">
