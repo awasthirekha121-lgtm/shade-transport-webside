@@ -3794,7 +3794,7 @@ html, body { overflow-x: hidden; max-width: 100vw; }
 /* Stats row */
 .clients-stats-row {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   margin-top: 48px;
   padding-top: 36px;
@@ -3819,9 +3819,9 @@ html, body { overflow-x: hidden; max-width: 100vw; }
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
-@media (max-width: 768px) {
-  .clients-stats-row { grid-template-columns: repeat(2, 1fr); gap: 16px; }
-  .clients-stat strong { font-size: 1.7rem; }
+@media (max-width: 640px) {
+  .clients-stats-row { grid-template-columns: 1fr; gap: 18px; }
+  .clients-stat strong { font-size: 1.85rem; }
 }
 @media (max-width: 480px) {
   .client-logo-card { min-width: 160px; padding: 12px 14px; }
