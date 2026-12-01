@@ -1143,15 +1143,16 @@ button {
    FLEET EXPLORER SECTION (12 VEHICLE CATEGORIES)
    ============================================================ */
 .fleet-section {
-  background: var(--night);
-  color: var(--paper-light);
+  background: var(--paper-light);
+  color: var(--ink);
+  border-top: 1px solid var(--line);
 }
 
 .fleet-heading-wrapper {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  border-bottom: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line);
   padding-bottom: 24px;
   margin-bottom: 36px;
 }
@@ -1160,11 +1161,11 @@ button {
   font-family: var(--serif);
   font-size: clamp(2.2rem, 3.8vw, 3.4rem);
   font-weight: 500;
-  color: var(--paper-light);
+  color: var(--ink);
 }
 
 .fleet-heading-wrapper h2 em {
-  color: var(--ochre);
+  color: var(--clay);
   font-style: italic;
 }
 
@@ -2010,8 +2011,8 @@ button {
    OUR FLEET HIGHLIGHTS & STANDARDS
    ============================================================ */
 .fleet-overview-strip {
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--paper);
+  border: 1px solid var(--line);
   border-radius: var(--radius-md);
   padding: 24px;
   margin-bottom: 32px;
@@ -2024,17 +2025,19 @@ button {
 }
 
 .fleet-standard-card {
-  background: rgba(24, 36, 40, 0.65);
-  border: 1px solid rgba(210, 164, 94, 0.2);
+  background: var(--paper-card);
+  border: 1px solid var(--line);
   border-radius: var(--radius-sm);
   padding: 16px;
   display: flex;
   flex-direction: column;
+  box-shadow: var(--shadow-sm);
   transition: all 0.2s ease;
 }
 
 .fleet-standard-card:hover {
-  border-color: var(--ochre);
+  border-color: var(--clay);
+  box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
 
@@ -2046,14 +2049,14 @@ button {
 .fleet-standard-title {
   font-family: var(--serif);
   font-size: 1.1rem;
-  color: #fff;
+  color: var(--ink);
   font-weight: 600;
   margin-bottom: 6px;
 }
 
 .fleet-standard-desc {
   font-size: 0.8rem;
-  color: #c0cac7;
+  color: var(--ink-light);
   line-height: 1.45;
 }
 
