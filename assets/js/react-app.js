@@ -507,10 +507,10 @@ function ShadeTransportApp() {
           {/* Heading */}
           <div className="fleet-heading-wrapper">
             <div>
-              <div className="eyebrow eyebrow-light"><span className="eyebrow-line"></span> OUR FLEET · 12 COMMERCIAL VEHICLE CLASSES</div>
+              <div className="eyebrow"><span className="eyebrow-line"></span> OUR FLEET · 12 COMMERCIAL VEHICLE CLASSES</div>
               <h2>Engineered for every load.<br /><em>Explore Our Fleet.</em></h2>
             </div>
-            <p style={{ maxWidth: '420px', color: '#c9d2d0', fontSize: '0.95rem' }}>
+            <p style={{ maxWidth: '420px', color: 'var(--ink-light)', fontSize: '0.95rem' }}>
               From compact pickups for inner-city distribution to heavy 40ft trailers, 32ft containers, and temperature-controlled reefers — BS-VI certified, AIS-140 GPS tracked.
             </p>
           </div>
@@ -519,13 +519,13 @@ function ShadeTransportApp() {
           <div className="fleet-overview-strip">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '18px', flexWrap: 'wrap', gap: '12px' }}>
               <div>
-                <span style={{ fontFamily: 'var(--mono)', fontSize: '0.74rem', color: 'var(--ochre)', letterSpacing: '0.08em' }}>PAN-INDIA FLEET CAPABILITY</span>
-                <h3 style={{ fontFamily: 'var(--serif)', fontSize: '1.35rem', color: '#fff', margin: '4px 0 0' }}>Fleet Standards &amp; Certifications</h3>
+                <span style={{ fontFamily: 'var(--mono)', fontSize: '0.74rem', color: 'var(--clay)', letterSpacing: '0.08em', fontWeight: 700 }}>PAN-INDIA FLEET CAPABILITY</span>
+                <h3 style={{ fontFamily: 'var(--serif)', fontSize: '1.35rem', color: 'var(--ink)', margin: '4px 0 0' }}>Fleet Standards &amp; Certifications</h3>
               </div>
               <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-                <span className="service-tag" style={{ background: 'rgba(255,255,255,0.08)', color: '#fff' }}>150+ Fleet Strength</span>
-                <span className="service-tag" style={{ background: 'rgba(255,255,255,0.08)', color: '#fff' }}>All 28 States Covered</span>
-                <span className="service-tag" style={{ background: 'rgba(255,255,255,0.08)', color: '#fff' }}>9 Major Ports</span>
+                <span className="service-tag" style={{ background: 'var(--paper-card)', color: 'var(--ink)', border: '1px solid var(--line)' }}>150+ Fleet Strength</span>
+                <span className="service-tag" style={{ background: 'var(--paper-card)', color: 'var(--ink)', border: '1px solid var(--line)' }}>All 28 States Covered</span>
+                <span className="service-tag" style={{ background: 'var(--paper-card)', color: 'var(--ink)', border: '1px solid var(--line)' }}>9 Major Ports</span>
               </div>
             </div>
             <div className="fleet-standards-grid">
@@ -541,7 +541,7 @@ function ShadeTransportApp() {
 
           {/* Book CTA */}
           <div style={{ textAlign: 'center', marginTop: '32px' }}>
-            <a href="tel:+919956750380" className="button button-primary" style={{ marginRight: '14px' }}>📞 Call to Book a Vehicle</a>
+            <a href="tel:+919956750380" className="button button-dark" style={{ marginRight: '14px' }}>📞 Call to Book a Vehicle</a>
             <a href="https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%20a%20vehicle%20booking." target="_blank" rel="noopener noreferrer" className="button button-whatsapp">💬 WhatsApp 24/7</a>
           </div>
 
