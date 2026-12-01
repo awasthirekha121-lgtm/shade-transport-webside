@@ -184,7 +184,8 @@ window.DIRECTORS_DATA = [
       "Driver Welfare & Highway Safety Programs"
     ],
     location: "Lucknow, Uttar Pradesh",
-    phone: "+91 8115137699",
+    phones: ["+91 8299215740", "+91 9956750378"],
+    phone: "+91 8299215740 / +91 9956750378",
     email: "shadetransportlko@gmail.com"
   },
   {
@@ -199,7 +200,8 @@ window.DIRECTORS_DATA = [
       "24/7 Dispatch Control & Quality Assurance"
     ],
     location: "Lucknow, Uttar Pradesh",
-    phone: "+91 8115137699",
+    phones: ["+91 9956750377", "+91 6306778412"],
+    phone: "+91 9956750377 / +91 6306778412",
     email: "shadetransportlko@gmail.com"
   }
 ];
