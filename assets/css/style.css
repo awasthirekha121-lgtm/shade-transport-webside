@@ -3820,8 +3820,20 @@ html, body { overflow-x: hidden; max-width: 100vw; }
   text-transform: uppercase;
 }
 @media (max-width: 640px) {
-  .clients-stats-row { grid-template-columns: 1fr; gap: 18px; }
-  .clients-stat strong { font-size: 1.85rem; }
+  .clients-stats-row {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 10px !important;
+    margin-top: 32px;
+    padding-top: 24px;
+  }
+  .clients-stat strong {
+    font-size: clamp(1.3rem, 5.2vw, 1.85rem);
+  }
+  .clients-stat span {
+    font-size: 0.6rem;
+    line-height: 1.3;
+    letter-spacing: 0.03em;
+  }
 }
 @media (max-width: 480px) {
   .client-logo-card { min-width: 160px; padding: 12px 14px; }
