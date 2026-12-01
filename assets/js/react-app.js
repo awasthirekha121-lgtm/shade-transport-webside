@@ -1,4 +1,4 @@
-﻿// Shade Transport Private Limited - Master React 18 Application
+// Shade Transport Private Limited - Master React 18 Application
 // Featuring 24/7 Service & Assistance, Compact India Map, Indian Trucks Fleet, and Directors
 const { useState, useMemo } = React;
 
@@ -53,9 +53,9 @@ function ShadeTransportApp() {
           <strong>24/7 DISPATCH DESK &amp; HIGHWAY BREAKDOWN ASSISTANCE ACTIVE</strong>
         </div>
         <div className="topline-right">
-          <a href="tel:+918115137699" className="topline-phone">
+          <a href="tel:+919956750380" className="topline-phone">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            24/7 Hotline: +91 8115137699
+            24/7 Hotline: +91 9956750380
           </a>
         </div>
       </div>
@@ -81,9 +81,9 @@ function ShadeTransportApp() {
         </nav>
 
         <div className="header-actions">
-          <a href="tel:+918115137699" className="nav-cta" style={{ background: '#24353b' }}>
+          <a href="tel:+919956750380" className="nav-cta" style={{ background: '#24353b' }}>
             <span className="pulse-dot" style={{ width: '6px', height: '6px' }}></span>
-            24/7 Support: 8115137699
+            24/7 Support: 9956750380
           </a>
           <button 
             className="mobile-menu-toggle" 
@@ -113,10 +113,10 @@ function ShadeTransportApp() {
           <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Headquarters &amp; Hubs</a>
         </nav>
         <div className="drawer-footer">
-          <a href="tel:+918115137699" className="button button-dark" style={{ width: '100%', marginBottom: '10px' }}>
-            Call 24/7: +91 8115137699
+          <a href="tel:+919956750380" className="button button-dark" style={{ width: '100%', marginBottom: '10px' }}>
+            Call 24/7: +91 9956750380
           </a>
-          <a href="https://wa.me/918115137699" target="_blank" rel="noopener noreferrer" className="button button-whatsapp" style={{ width: '100%' }}>
+          <a href="https://wa.me/919956750380" target="_blank" rel="noopener noreferrer" className="button button-whatsapp" style={{ width: '100%' }}>
             WhatsApp 24/7 Desk
           </a>
         </div>
@@ -143,7 +143,7 @@ function ShadeTransportApp() {
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
             <a 
-              href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%2024%2F7%20transport%20assistance%20or%20packers%20and%20movers%20service.%20Please%20share%20details." 
+              href="https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%2024%2F7%20transport%20assistance%20or%20packers%20and%20movers%20service.%20Please%20share%20details." 
               className="button button-whatsapp" 
               target="_blank" 
               rel="noopener noreferrer"
@@ -151,9 +151,9 @@ function ShadeTransportApp() {
               <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
               Chat on WhatsApp (24/7)
             </a>
-            <a href="tel:+918115137699" className="button button-light">
+            <a href="tel:+919956750380" className="button button-light">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Direct Call: 8115137699
+              Direct Call: 9956750380
             </a>
           </div>
 
@@ -189,7 +189,7 @@ function ShadeTransportApp() {
             <div className="call-toggle-body">
               <div className="call-toggle-info">
                 <span className="call-toggle-number">
-                  {callToggleMode === 'call' ? '+91 8115137699' : '+91 8115137699'}
+                  {callToggleMode === 'call' ? '+91 9956750380' : '+91 9956750380'}
                 </span>
                 <span className="call-toggle-status">
                   <span className="pulse-dot"></span>
@@ -198,11 +198,11 @@ function ShadeTransportApp() {
               </div>
               <div>
                 {callToggleMode === 'call' ? (
-                  <a href="tel:+918115137699" className="button button-clay" style={{ padding: '9px 20px', fontSize: '0.84rem' }}>
+                  <a href="tel:+919956750380" className="button button-clay" style={{ padding: '9px 20px', fontSize: '0.84rem' }}>
                     📞 Call 24/7 Hotline
                   </a>
                 ) : (
-                  <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%20immediate%20transport%20assistance%20or%20truck%20quote." target="_blank" rel="noopener noreferrer" className="button button-whatsapp" style={{ padding: '9px 20px', fontSize: '0.84rem' }}>
+                  <a href="https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%20immediate%20transport%20assistance%20or%20truck%20quote." target="_blank" rel="noopener noreferrer" className="button button-whatsapp" style={{ padding: '9px 20px', fontSize: '0.84rem' }}>
                     💬 Chat on WhatsApp
                   </a>
                 )}
@@ -353,7 +353,7 @@ function ShadeTransportApp() {
                 desc: 'Dedicated non-stop trucks assigned exclusively to your consignment from Lucknow to any destination or port across India. Direct point-to-point transit with zero intermediate handling.',
                 tags: ['Direct Highway Transit', 'Sealed Containers', '24/7 Monitored'],
                 cta: 'Book FTL via WhatsApp →',
-                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20inquire%20about%20Full%20Truckload%20(FTL)%20service.',
+                href: 'https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20inquire%20about%20Full%20Truckload%20(FTL)%20service.',
                 external: true,
                 icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>,
               },
@@ -363,7 +363,7 @@ function ShadeTransportApp() {
                 desc: 'Professional residential and corporate relocation in Lucknow and interstate. Complete 5-layer protective packing, cautious handling of delicate glassware, furniture assembly, and doorstep unpacking.',
                 tags: ['5-Layer Bubble Packing', 'Trained Crew', 'Transit Insurance'],
                 cta: 'Plan Home Move →',
-                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20plan%20a%20home%20or%20office%20move%20with%20your%20movers%20and%20packers%20team.',
+                href: 'https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20plan%20a%20home%20or%20office%20move%20with%20your%20movers%20and%20packers%20team.',
                 external: true,
                 icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>,
               },
@@ -373,7 +373,7 @@ function ShadeTransportApp() {
                 desc: 'Economical shared cargo transportation for smaller commercial shipments that do not require an entire vehicle. Scheduled regional departures connecting Lucknow to major economic hubs.',
                 tags: ['Cost Efficient', 'Scheduled Departures', 'Hub Consolidation'],
                 cta: 'Inquire Part Load →',
-                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20have%20a%20part-load%20parcel%20consignment.',
+                href: 'https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20have%20a%20part-load%20parcel%20consignment.',
                 external: true,
                 icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>,
               },
@@ -393,7 +393,7 @@ function ShadeTransportApp() {
                 desc: 'Precision refrigerated trucks maintaining temperatures from -25°C to +15°C for pharmaceuticals, vaccines, dairy products, and perishable agricultural commodities.',
                 tags: ['Continuous Temp Log', 'Pharma Grade', 'Express Transit'],
                 cta: 'Request Cold Chain →',
-                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%20refrigerated%20reefer%20vehicle%20service.',
+                href: 'https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%20refrigerated%20reefer%20vehicle%20service.',
                 external: true,
                 icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><path d="m4.93 4.93 14.14 14.14"/><path d="m19.07 4.93-14.14 14.14"/></svg>,
               },
@@ -403,7 +403,7 @@ function ShadeTransportApp() {
                 desc: 'Strategically located storage, transshipment, and distribution facilities in Transport Nagar, Lucknow with 24/7 security, material handling equipment, and inventory control.',
                 tags: ['Transport Nagar Lucknow', 'Safe Staging', '24/7 Security'],
                 cta: 'Inquire Warehousing →',
-                href: 'https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20am%20interested%20in%20warehousing%20and%20staging%20at%20Transport%20Nagar%20Lucknow.',
+                href: 'https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20am%20interested%20in%20warehousing%20and%20staging%20at%20Transport%20Nagar%20Lucknow.',
                 external: true,
                 icon: <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><line x1="9" y1="9" x2="9" y2="9.01"/><line x1="9" y1="12" x2="9" y2="12.01"/><line x1="9" y1="15" x2="9" y2="15.01"/><line x1="9" y1="18" x2="9" y2="18.01"/></svg>,
               },
@@ -541,8 +541,8 @@ function ShadeTransportApp() {
 
           {/* Book CTA */}
           <div style={{ textAlign: 'center', marginTop: '32px' }}>
-            <a href="tel:+918115137699" className="button button-primary" style={{ marginRight: '14px' }}>📞 Call to Book a Vehicle</a>
-            <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%20a%20vehicle%20booking." target="_blank" rel="noopener noreferrer" className="button button-whatsapp">💬 WhatsApp 24/7</a>
+            <a href="tel:+919956750380" className="button button-primary" style={{ marginRight: '14px' }}>📞 Call to Book a Vehicle</a>
+            <a href="https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%20a%20vehicle%20booking." target="_blank" rel="noopener noreferrer" className="button button-whatsapp">💬 WhatsApp 24/7</a>
           </div>
 
         </div>
@@ -590,7 +590,7 @@ function ShadeTransportApp() {
 
               <div style={{ display: 'flex', gap: '12px', marginTop: '20px', flexWrap: 'wrap' }}>
                 <a 
-                  href={`https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20book%20the%20${encodeURIComponent(selectedVehicle.title)}%20(${encodeURIComponent(selectedVehicle.capacity)}).%20Please%20share%20availability%20and%20rates.`}
+                  href={`https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20want%20to%20book%20the%20${encodeURIComponent(selectedVehicle.title)}%20(${encodeURIComponent(selectedVehicle.capacity)}).%20Please%20share%20availability%20and%20rates.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="button button-whatsapp"
@@ -599,7 +599,7 @@ function ShadeTransportApp() {
                   Book via WhatsApp (24/7)
                 </a>
                 <a 
-                  href="tel:+918115137699"
+                  href="tel:+919956750380"
                   className="button button-dark"
                 >
                   Call Hotline
@@ -710,10 +710,12 @@ function ShadeTransportApp() {
                 </div>
 
                 <div className="director-contact-strip">
-                  <a href={`tel:${director.phone}`} className="director-contact-btn">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    Contact: {director.phone}
-                  </a>
+                  {(director.phones || [director.phone]).map((num, idx) => (
+                    <a key={idx} href={`tel:${num.replace(/\s+/g, '')}`} className="director-contact-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      {num}
+                    </a>
+                  ))}
                   <a href={`mailto:${director.email}`} className="director-contact-btn">
                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
                     {director.email}
@@ -774,7 +776,7 @@ function ShadeTransportApp() {
               <div className="assistance-icon-wrap">📞</div>
               <h3>24/7 Direct Booking &amp; Helpline</h3>
               <p>
-                Call our direct desk at <strong>+91 8115137699</strong> at any hour of the day or night. Instant vehicle placement for urgent consignments, machinery, or home shifting.
+                Call our direct desk at <strong>+91 9956750380</strong> at any hour of the day or night. Instant vehicle placement for urgent consignments, machinery, or home shifting.
               </p>
               <span className="assistance-pill">Toll-Free &amp; Direct Support</span>
             </div>
@@ -868,7 +870,7 @@ function ShadeTransportApp() {
                   <span className="gallery-cta-badge">📡 AIS-140 GPS</span>
                   <span className="gallery-cta-badge">⏰ 24/7 Operations</span>
                 </div>
-                <a href="tel:+918115137699" className="button button-primary">Book a Vehicle Now →</a>
+                <a href="tel:+919956750380" className="button button-primary">Book a Vehicle Now →</a>
               </div>
             </div>
           </section>
@@ -946,7 +948,7 @@ function ShadeTransportApp() {
             {[
               {
                 q: "Do you operate 24 hours a day, 7 days a week?",
-                a: "Yes. Shade Transport Private Limited maintains a 24/7 live dispatch desk and highway breakdown assistance network. You can reach our operations coordinators at +91 8115137699 day or night for vehicle bookings, transit updates, or urgent assistance."
+                a: "Yes. Shade Transport Private Limited maintains a 24/7 live dispatch desk and highway breakdown assistance network. You can reach our operations coordinators at +91 9956750380 day or night for vehicle bookings, transit updates, or urgent assistance."
               },
               {
                 q: "Which seaports and dry ports do you connect from Lucknow?",
@@ -1003,7 +1005,7 @@ function ShadeTransportApp() {
                 </div>
                 <div>
                   <strong>24/7 Phone &amp; Emergency Highway Helpline</strong>
-                  <a href="tel:+918115137699" style={{ display: 'block', fontWeight: 'bold', color: 'var(--ink)' }}>+91 8115137699</a>
+                  <a href="tel:+919956750380" style={{ display: 'block', fontWeight: 'bold', color: 'var(--ink)' }}>+91 9956750380</a>
                   <small style={{ color: 'var(--ink-muted)' }}>Operated 24/7 by on-duty dispatch officers</small>
                 </div>
               </div>
@@ -1014,7 +1016,7 @@ function ShadeTransportApp() {
                 </div>
                 <div>
                   <strong>24/7 WhatsApp Immediate Support</strong>
-                  <a href="https://wa.me/918115137699" target="_blank" rel="noopener noreferrer" style={{ display: 'block', fontWeight: 'bold', color: 'var(--clay)' }}>+91 8115137699</a>
+                  <a href="https://wa.me/919956750380" target="_blank" rel="noopener noreferrer" style={{ display: 'block', fontWeight: 'bold', color: 'var(--clay)' }}>+91 9956750380</a>
                   <small style={{ color: 'var(--ink-muted)' }}>Send route details for immediate confirmation</small>
                 </div>
               </div>
@@ -1058,12 +1060,12 @@ function ShadeTransportApp() {
             </div>
 
             <div className="support-action-buttons">
-              <a href="tel:+918115137699" className="button button-dark" style={{ width: '100%', padding: '14px' }}>
+              <a href="tel:+919956750380" className="button button-dark" style={{ width: '100%', padding: '14px' }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                Call 24/7 Helpline (+91 8115137699)
+                Call 24/7 Helpline (+91 9956750380)
               </a>
-              <a href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%2024%2F7%20transport%20assistance%20or%20booking." target="_blank" rel="noopener noreferrer" className="button button-whatsapp" style={{ width: '100%', padding: '14px' }}>
-                Chat on WhatsApp (+91 8115137699)
+              <a href="https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%2024%2F7%20transport%20assistance%20or%20booking." target="_blank" rel="noopener noreferrer" className="button button-whatsapp" style={{ width: '100%', padding: '14px' }}>
+                Chat on WhatsApp (+91 9956750380)
               </a>
             </div>
 
@@ -1076,7 +1078,7 @@ function ShadeTransportApp() {
                 referrerPolicy="no-referrer-when-downgrade"
               ></iframe>
               <a 
-                href="https://maps.app.goo.gl/VDGzFLWJpBUHx15dA" 
+                href="https://share.google/v2pEXSCHVzo1xy0U5" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="map-open-link"
@@ -1137,11 +1139,11 @@ function ShadeTransportApp() {
             <div style={{ fontSize: '0.85rem', color: '#c0cac7', lineHeight: 1.6, display: 'flex', flexDirection: 'column', gap: '10px' }}>
               <div>
                 <strong style={{ color: '#fff', display: 'block' }}>24/7 Helpline:</strong>
-                <a href="tel:+918115137699" style={{ color: 'var(--ochre)', fontWeight: 'bold' }}>+91 8115137699</a>
+                <a href="tel:+919956750380" style={{ color: 'var(--ochre)', fontWeight: 'bold' }}>+91 9956750380</a>
               </div>
               <div>
                 <strong style={{ color: '#fff', display: 'block' }}>WhatsApp:</strong>
-                <a href="https://wa.me/918115137699" target="_blank" rel="noopener noreferrer" style={{ color: '#25d366' }}>+91 8115137699</a>
+                <a href="https://wa.me/919956750380" target="_blank" rel="noopener noreferrer" style={{ color: '#25d366' }}>+91 9956750380</a>
               </div>
               <div>
                 <strong style={{ color: '#fff', display: 'block' }}>Email:</strong>
@@ -1166,12 +1168,12 @@ function ShadeTransportApp() {
 
       {/* Floating Dual Call / WhatsApp Dock */}
       <div className="floating-dual-dock" role="complementary" aria-label="Instant Contact Options">
-        <a href="tel:+918115137699" className="dock-call-btn" title="Call 24/7 Transport Hotline">
+        <a href="tel:+919956750380" className="dock-call-btn" title="Call 24/7 Transport Hotline">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          <span>Call 8115137699</span>
+          <span>Call 9956750380</span>
         </a>
         <a 
-          href="https://wa.me/918115137699?text=Hi%20Shade%20Transport%2C%20I%20need%2024%2F7%20transport%20assistance%20or%20booking." 
+          href="https://wa.me/919956750380?text=Hi%20Shade%20Transport%2C%20I%20need%2024%2F7%20transport%20assistance%20or%20booking." 
           className="dock-whatsapp-btn"
           target="_blank"
           rel="noopener noreferrer"
